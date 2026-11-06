@@ -13,8 +13,6 @@
 | **ПИ-252** | Теория информации и кодирования | [33 темы](konspekty/info-theory/README.md) | [зачёт, конец семестра](tiik-pi-252/README.md) |
 | **ПИ-265** | Математика | [33 темы](konspekty/math-vuz/README.md) | [экзамен, январь](math-pi-265/README.md) |
 | **ПИ-265** | Физика | [конспекты](konspekty/physics-vuz/README.md) | [экзамен, январь](physics-pi-265/README.md) |
-| **9/3-РПО-24/1**, **9/3-РПО-24/2** | Основы алгоритмизации и программирования (C#) | [41 тема](konspekty/programming-basics/README.md) | [экзамен, зимняя сессия](ooap-rpo-24/README.md) |
-
 
 ## Как найти нужную тему
 
